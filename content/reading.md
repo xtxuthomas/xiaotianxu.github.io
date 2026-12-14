@@ -10,6 +10,14 @@ readingList: true
 
 ---
 
+## the week of 2026/12/14
+
+- [Equal- and unequal-mass subpopulations of binary black holes with distinct spins](https://arxiv.org/abs/2612.18144): Jack Heinzel, Matthew Mould
+- [Global Structure of the Compact Binary Population: The Twin and Mixed Sequences](https://arxiv.org/abs/2612.18858): T. A. Callister, C. C. A. Mayer, E. Flanagan, F. Antonini
+- [Support for structure near 20 M☉ and 60 M☉ in the GWTC-5.0 binary black hole primary-mass distribution with two independent flexible analyses](https://arxiv.org/abs/2612.19004): Sofia Alvarez-Lopez, Ivan Juarez Reyes, Salvatore Vitale, Ben Farr, Amanda M. Farah
+
+---
+
 ## the week of 2026/12/07
 
 - Gaia DR4: [The environment and nature of MWC 656 in Gaia DR4](https://arxiv.org/abs/2612.15447): P. Gandhi, C. S. Stalin, S. Muneer, D. Stern, C. Knigge
