@@ -15,6 +15,17 @@ readingList: true
 - [Equal- and unequal-mass subpopulations of binary black holes with distinct spins](https://arxiv.org/abs/2612.18144): Jack Heinzel, Matthew Mould
 - [Global Structure of the Compact Binary Population: The Twin and Mixed Sequences](https://arxiv.org/abs/2612.18858): T. A. Callister, C. C. A. Mayer, E. Flanagan, F. Antonini
 - [Support for structure near 20 M☉ and 60 M☉ in the GWTC-5.0 binary black hole primary-mass distribution with two independent flexible analyses](https://arxiv.org/abs/2612.19004): Sofia Alvarez-Lopez, Ivan Juarez Reyes, Salvatore Vitale, Ben Farr, Amanda M. Farah
+- Gaia DR4: [Tertiary stars of dormant black hole binaries discovered by Gaia](https://arxiv.org/abs/2612.22684): Ataru Tanikawa, Takato Tokuno
+- [Enhanced Mass Loss in Off-Axis Stellar Collisions Involving Terminal-Age Main-Sequence Stars](https://arxiv.org/abs/2612.24725): Julian Leon Saling, Michela Mapelli, M. Paola Vaccaro, Irene Paulus
+- Gaia DR4: [Weighing a young pulsar and its Be companion with Gaia DR4, VLBI, and pulsar timing](https://arxiv.org/abs/2612.24397): J. Moldón, M. Ribó, J. C. A. Miller-Jones, A. T. Deller, P. Ramos
+- [No Evidence for Kick-Induced Spin in the Observed Pulsar Population](https://arxiv.org/abs/2612.23570): Zheng Li, Zhi-Qiang You, Xiaojin Liu, Xing-Jiang Zhu
+- [Survival of Small Carbonaceous Dust Created by WR 140](https://arxiv.org/abs/2612.23269): Emma P. Lieb, Ryan M. Lau, Jennifer L. Hoffman, Takashi Onaka, Peredur M. Williams
+- Gaia DR4: [A Mass-Gap Black Hole Candidate in a 63-Day Binary Identified with Gaia DR4](https://arxiv.org/abs/2612.23196): Zhuofu (Chester) Li
+- [GWTC-6.0: An Introduction to Version 6.0 of the Gravitational-Wave Transient Catalog](https://dcc.ligo.org/LIGO-P2600193/public): LIGO Scientific Collaboration, Virgo Collaboration, KAGRA Collaboration
+- [GWTC-6.0: Methods for Identifying and Characterizing Gravitational-wave Transients](https://dcc.ligo.org/LIGO-P2600205/public): LIGO Scientific Collaboration, Virgo Collaboration, KAGRA Collaboration
+- [GWTC-6.0: Observations Up to the End of the Fourth LIGO-Virgo-KAGRA Observing Run](https://arxiv.org/abs/2612.23563): LIGO Scientific Collaboration, Virgo Collaboration, KAGRA Collaboration, additional authors
+- [GWTC-6.0: Population Properties of Merging Compact Binaries](https://arxiv.org/abs/2612.23189): LIGO Scientific Collaboration, Virgo Collaboration, KAGRA Collaboration
+- [GWTC-6: Constraints on the Cosmic Expansion Rate and Modified Gravitational-Wave Propagation](https://arxiv.org/abs/2612.23218): LIGO Scientific Collaboration, Virgo Collaboration, KAGRA Collaboration
 
 ---
 
