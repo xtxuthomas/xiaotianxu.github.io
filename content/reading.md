@@ -26,6 +26,9 @@ readingList: true
 - [GWTC-6.0: Observations Up to the End of the Fourth LIGO-Virgo-KAGRA Observing Run](https://arxiv.org/abs/2612.23563): LIGO Scientific Collaboration, Virgo Collaboration, KAGRA Collaboration, additional authors
 - [GWTC-6.0: Population Properties of Merging Compact Binaries](https://arxiv.org/abs/2612.23189): LIGO Scientific Collaboration, Virgo Collaboration, KAGRA Collaboration
 - [GWTC-6: Constraints on the Cosmic Expansion Rate and Modified Gravitational-Wave Propagation](https://arxiv.org/abs/2612.23218): LIGO Scientific Collaboration, Virgo Collaboration, KAGRA Collaboration
+- [Chance coincidences and the odds of gravitational-wave–supernova associations](https://arxiv.org/abs/2612.27026): Paul D. Lasky, Fiona Panther, Nikhil Sarin
+- [A three-dimensional atlas of the binary black hole population after GWTC-5](https://arxiv.org/abs/2612.27030): Thomas Dent, Jam Sadiq, Ana Lorenzo-Medina, Juan Calderon Bustillo, Andrew Lundgren
+- [NSF-DOE Vera C. Rubin Observatory follow-up of the sub-solar mass gravitational wave candidate S251112cm](https://arxiv.org/abs/2612.27087): Shreya Anand, Sean MacBride, Erin Howard, Eric Bellm, Tatiana Acero-Cuellar
 
 ---
 
