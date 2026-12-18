@@ -21,7 +21,7 @@ readingList: true
 - [No Evidence for Kick-Induced Spin in the Observed Pulsar Population](https://arxiv.org/abs/2612.23570): Zheng Li, Zhi-Qiang You, Xiaojin Liu, Xing-Jiang Zhu
 - [Survival of Small Carbonaceous Dust Created by WR 140](https://arxiv.org/abs/2612.23269): Emma P. Lieb, Ryan M. Lau, Jennifer L. Hoffman, Takashi Onaka, Peredur M. Williams
 - Gaia DR4: [A Mass-Gap Black Hole Candidate in a 63-Day Binary Identified with Gaia DR4](https://arxiv.org/abs/2612.23196): Zhuofu (Chester) Li
-- [GWTC-6.0: An Introduction to Version 6.0 of the Gravitational-Wave Transient Catalog](https://dcc.ligo.org/LIGO-P2600193/public): LIGO Scientific Collaboration, Virgo Collaboration, KAGRA Collaboration
+- [GWTC-6.0: An Introduction to Version 6.0 of the Gravitational-Wave Transient Catalog](https://arxiv.org/abs/2612.29073): LIGO Scientific Collaboration, Virgo Collaboration, KAGRA Collaboration
 - [GWTC-6.0: Methods for Identifying and Characterizing Gravitational-wave Transients](https://dcc.ligo.org/LIGO-P2600205/public): LIGO Scientific Collaboration, Virgo Collaboration, KAGRA Collaboration
 - [GWTC-6.0: Observations Up to the End of the Fourth LIGO-Virgo-KAGRA Observing Run](https://arxiv.org/abs/2612.23563): LIGO Scientific Collaboration, Virgo Collaboration, KAGRA Collaboration, additional authors
 - [GWTC-6.0: Population Properties of Merging Compact Binaries](https://arxiv.org/abs/2612.23189): LIGO Scientific Collaboration, Virgo Collaboration, KAGRA Collaboration
@@ -29,6 +29,15 @@ readingList: true
 - [Chance coincidences and the odds of gravitational-wave–supernova associations](https://arxiv.org/abs/2612.27026): Paul D. Lasky, Fiona Panther, Nikhil Sarin
 - [A three-dimensional atlas of the binary black hole population after GWTC-5](https://arxiv.org/abs/2612.27030): Thomas Dent, Jam Sadiq, Ana Lorenzo-Medina, Juan Calderon Bustillo, Andrew Lundgren
 - [NSF-DOE Vera C. Rubin Observatory follow-up of the sub-solar mass gravitational wave candidate S251112cm](https://arxiv.org/abs/2612.27087): Shreya Anand, Sean MacBride, Erin Howard, Eric Bellm, Tatiana Acero-Cuellar
+- Gaia DR4: [A recently disrupted globular cluster in the inner Galaxy revealed by an overdensity of nitrogen-rich stars in Gaia DR4](https://arxiv.org/abs/2612.28773): Sarah G. Kane, Anke Ardern-Arentsen, HanYuan Zhang, Adam M. Dillamore, Alexander P. Ji
+- [The metallicity gradient along the tail of JW100: evidence for mixing between stripped gas and the hot wind](https://arxiv.org/abs/2612.28646): Francesco Bollati, Rainer Weinberger, Niklas Dusch, Timon Thomas
+- [An extremely metal-poor planetary nebula with a high N/O ratio in the isolated dwarf spheroidal galaxy PGC 2801026](https://arxiv.org/abs/2612.27667): I. A. Zinchenko, E. K. Grebel, P. Papaderos, J. M. Vilchez, C. Kehrig
+- [Wolf-Rayet progenitors: Shock-Powered Precursors of Type Ibn Supernovae](https://arxiv.org/abs/2612.27554): Yusuke Inoue, Keiichi Maeda
+- Gaia DR4: [Gaia Data Release 4. Search for binaries with compact companions through large-amplitude ellipsoidal modulation](https://arxiv.org/abs/2612.27483): M. Pawlak, T. Mazeh, M. Ratajczak, Ł. Wyrzykowski, M. Wicker
+- Gaia DR4: [New highly plausible black holes with luminous companions in Gaia DR4](https://arxiv.org/abs/2612.29369): Tatiana Mouzykantskii, Zofia Kaczmarek, Vasily Belokurov
+- [Does Magnetism Play by the Same Rules in Classical Be Stars?](https://arxiv.org/abs/2612.28999): Patrick Stanley, Tali Natan, Véronique Petit, Coralie Neiner, Gregg Wade
+- [Neutron-star merger theory at the end of 2026](https://arxiv.org/abs/2612.28985): David Radice
+- [Binarity at LOw Metallicity (BLOeM): Double-lined early B-type spectroscopic binaries in the SMC](https://arxiv.org/abs/2612.28918): T. Sayada, T. Shenar, R. Ovadia, Z. Z. Katabi, J. Bodensteiner
 
 ---
 
