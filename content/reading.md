@@ -5,8 +5,10 @@ hideMeta: true
 readingList: true
 ---
 
-<!-- Add one Markdown bullet per paper under its arXiv submission year.
-     Link the title to https://arxiv.org/abs/ARXIV_ID and list up to five authors. -->
+<!-- Add one Markdown bullet per paper under the current week.
+     Link the title to https://arxiv.org/abs/ARXIV_ID and list up to five authors.
+     Titles containing BLOeM or Binarity at Low Metallicity get the BLOeM: prefix
+     automatically. For other titles from this survey, type BLOeM: before the link. -->
 
 ---
 
