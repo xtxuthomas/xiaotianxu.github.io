@@ -40,6 +40,7 @@ readingList: true
 - [Does Magnetism Play by the Same Rules in Classical Be Stars?](https://arxiv.org/abs/2612.28999): Patrick Stanley, Tali Natan, Véronique Petit, Coralie Neiner, Gregg Wade
 - [Neutron-star merger theory at the end of 2026](https://arxiv.org/abs/2612.28985): David Radice
 - [Binarity at LOw Metallicity (BLOeM): Double-lined early B-type spectroscopic binaries in the SMC](https://arxiv.org/abs/2612.28918): T. Sayada, T. Shenar, R. Ovadia, Z. Z. Katabi, J. Bodensteiner
+- [Outer Lagrangian point mass loss is a crucial but underappreciated process in massive binary evolution](https://arxiv.org/abs/2612.24991): Zepei Xing, Vicky Kalogera, Jeff Andrews, Max Briel, Abhishek Chattaraj
 
 ---
 
