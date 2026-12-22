@@ -12,6 +12,28 @@ readingList: true
 
 ---
 
+## the week of 2026/12/21
+
+- [A Luminous Common-Envelope Progenitor Candidate for the Type Ia-CSM SN 2026sqf](https://arxiv.org/abs/2612.35463): Aswin Suresh, Charles D. Kilpatrick, Wynn V. Jacobson-Galán, Hila Glanz, Alexa C. Gordon
+- Gaia DR4: [The symbiotic X-ray binary V934 Her: A precise orbital characterization with Gaia DR4 and Doppler data](https://arxiv.org/abs/2612.35229): S. Y. Stefanov, A. K. Stefanov, K. A. Stoyanov, D. Ruseva, T. C. Schiwy
+- Gaia DR4: [The Gaia-BHOI-074 triple system with a wide outer orbit](https://arxiv.org/abs/2612.34977): Yunlang Guo, Bo Wang, Jiao Li, Zhanwen Han
+- Gaia DR4: [Orbital Elements and Component Masses of X-Ray Binaries from Gaia DR4](https://arxiv.org/abs/2612.34326): Ying-jie Li, Xianjin Shen, Dejian Liu, Zehao Lin, Jingjing Li
+- [Are Nitrogen-Enhanced Metal-Poor (NEMP) Stars Evolved or Rotating CEMP Stars? Evidence from Detailed Chemical Analysis of Two New NEMP Stars](https://arxiv.org/abs/2612.34123): M. V. Keerthy, S. K. Jeena, Drisya Karinkuzhi, Projjwal Banerjee, J. A. Han
+- Gaia DR4: [Massive Companions to APOGEE Evolved Stars: Joint Orbital Constraints from Gaia Astrometry and Radial Velocities](https://arxiv.org/abs/2612.33854): Xianjin Shen, Ying-Jie Li, Zehao Lin, Dejian Liu, Yan Sun
+- [Universal correlations for supernova explosions of single and binary-stripped stars](https://arxiv.org/abs/2612.33807): Kanji Mori, Fabian R. N. Schneider, Takashi J. Moriya, Ryotaro Chiba, Andris Dorozsmai
+- [Li, C, N, and O abundances and ¹²C/¹³C ratios in open clusters: Evolution and applicability as chemical clocks](https://arxiv.org/abs/2612.33454): Vilius Bagdonas, Gražina Tautvaišienė, Rodolfo Smiljanic, Arnas Drazdauskas, Šarūnas Mikolaitis
+- Gaia DR4: [OpenOrbit: Four million binaries and 45 black hole candidates from Gaia DR4 astrometry](https://arxiv.org/abs/2612.30798v1): Kareem El-Badry, Hans-Walter Rix, Casey Y. Lam, Natsuko Yamaguchi, Cheyanne Shariat
+- Gaia DR4: [Gaia's Eleven: A 1.31-Day Black Hole Binary and Ten Further Dormant Black Holes discovered through Joint Astrometric and Spectroscopic Modeling of Gaia DR4](https://arxiv.org/abs/2612.33435): Wassim Tenachi, Rodrigo Ibata, Salvatore Ferrone, Anirudh Shankar
+- Gaia DR4: [Periodic Photometric Variation of Gaia BH4: Ellipsoidal and Doppler Beaming Modulations](https://arxiv.org/abs/2612.33098): Avraham Binnenfeld, Tsevi Mazeh, David Ehrenreich, Sahar Shahaf, Tomer Levy
+- [Spin Me Right Round: Accretion Spin-up and Spin-down in Wide-Binary Dwarf Carbon Stars](https://arxiv.org/abs/2612.32503): Benjamin R. Roulston, Alexander Rosmarino, Lucas Borges Ferreira da Rocha, Arnaud Soulard, Paul J. Green
+- [SN 2025gvs: A short-plateau Type IIP supernova from a low-mass red supergiant progenitor](https://arxiv.org/abs/2612.31583): Ze-Hui Peng, Ning-Chen Sun, Qiang Xi, Jiewei Zhao, Brajesh Kumar
+- [Flash spectroscopy of three Type II-P supernovae: pre-supernova mass loss from partially stripped progenitors](https://arxiv.org/abs/2612.31582): Zi-Yang Wang, Ning-Chen Sun, Qiang Xi, Ying-Zhen Cui, Samaporn Tinyanont
+- [SN 2025bco: A luminous, slowly evolving Type IIn supernova with long-lived hydrogen emission](https://arxiv.org/abs/2612.31568): Zi-Yang Wang, Ning-Chen Sun, Qiang Xi, David Aguado, Ismael Pérez-Fournon
+- [SN 2025cfc: A Type IIP supernova in UGC 5695 with dense circumstellar medium](https://arxiv.org/abs/2612.31564): Xiaohan Chen, Ning-Chen Sun, Beichuan Wang, Qiang Xi, Chun Chen
+- [SN 2025mqc: A Rapidly Evolving Type Ic Supernova Powered by Circumstellar Interaction and Radioactive Decay](https://arxiv.org/abs/2612.31534): Qiang Xi, Ning-Chen Sun, Ezequiel Treister, Zhen Guo, Franz E. Bauer
+
+---
+
 ## the week of 2026/12/14
 
 - [Equal- and unequal-mass subpopulations of binary black holes with distinct spins](https://arxiv.org/abs/2612.18144): Jack Heinzel, Matthew Mould
