@@ -31,6 +31,10 @@ readingList: true
 - [SN 2025bco: A luminous, slowly evolving Type IIn supernova with long-lived hydrogen emission](https://arxiv.org/abs/2612.31568): Zi-Yang Wang, Ning-Chen Sun, Qiang Xi, David Aguado, Ismael Pérez-Fournon
 - [SN 2025cfc: A Type IIP supernova in UGC 5695 with dense circumstellar medium](https://arxiv.org/abs/2612.31564): Xiaohan Chen, Ning-Chen Sun, Beichuan Wang, Qiang Xi, Chun Chen
 - [SN 2025mqc: A Rapidly Evolving Type Ic Supernova Powered by Circumstellar Interaction and Radioactive Decay](https://arxiv.org/abs/2612.31534): Qiang Xi, Ning-Chen Sun, Ezequiel Treister, Zhen Guo, Franz E. Bauer
+- [Stripped-envelope stars in different metallicity environments. II. Type I supernovae and compact remnants](https://arxiv.org/abs/2204.00025): David R. Aguilera-Dena, Bernhard Müller, John Antoniadis, Norbert Langer, Luc Dessart
+- [Stripped-Envelope Stars in Different Metallicity Environments I. Evolutionary Phases, Classification and Populations](https://arxiv.org/abs/2112.06948): David R. Aguilera-Dena, Norbert Langer, John Antoniadis, Daniel Pauli, Luc Dessart
+- [Pre-collapse Properties of Superluminous Supernovae and Long Gamma-Ray Burst Progenitor Models](https://arxiv.org/abs/2008.09132): David R. Aguilera-Dena, Norbert Langer, John Antoniadis, Bernhard Müller
+- [Supernovae Ib and Ic from the explosion of helium stars](https://arxiv.org/abs/2008.07601): Luc Dessart, Sung-Chul Yoon, David R. Aguilera-Dena, Norbert Langer
 
 ---
 
