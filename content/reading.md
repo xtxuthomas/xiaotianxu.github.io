@@ -35,6 +35,11 @@ readingList: true
 - [Stripped-Envelope Stars in Different Metallicity Environments I. Evolutionary Phases, Classification and Populations](https://arxiv.org/abs/2112.06948): David R. Aguilera-Dena, Norbert Langer, John Antoniadis, Daniel Pauli, Luc Dessart
 - [Pre-collapse Properties of Superluminous Supernovae and Long Gamma-Ray Burst Progenitor Models](https://arxiv.org/abs/2008.09132): David R. Aguilera-Dena, Norbert Langer, John Antoniadis, Bernhard Müller
 - [Supernovae Ib and Ic from the explosion of helium stars](https://arxiv.org/abs/2008.07601): Luc Dessart, Sung-Chul Yoon, David R. Aguilera-Dena, Norbert Langer
+- [Weighing neutron stars and white dwarfs in wide accreting binaries](https://arxiv.org/abs/2612.35582): Sayantan Bhattacharya, Sudip Bhattacharyya
+- [Fast intermediate-mass black hole growth via repeated mergers of Population III and II stellar black holes](https://arxiv.org/abs/2612.35667): Manuel Arca Sedda, Alessandro Lupi
+- [Pop-III Stars and their Remnant Black Holes: The First Joint Constraints from JWST and LIGO-Virgo-KAGRA Stochastic Gravitational Wave Background](https://arxiv.org/abs/2612.36375): Harsh Mehta, Mohit Raj Sah, Suvodip Mukherjee
+- Gaia DR4: [Long-period Galactic Wolf-Rayet binaries are truly missing: Constraints from Gaia DR4 astrometry and binary population synthesis](https://arxiv.org/abs/2612.37682): K. Deshmukh, H. Sana, T. Shenar, M. M. Briel, D. Pauli
+- [Far from home: Understanding the large offsets of short gamma-ray bursts with POSYDON](https://arxiv.org/abs/2612.36240): Ish Gupta, Abhishek Chattaraj, Debatri Chattopadhyay, Michael Zevin, Wen-fai Fong
 
 ---
 
