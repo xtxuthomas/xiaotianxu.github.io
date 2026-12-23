@@ -41,6 +41,7 @@ readingList: true
 - Gaia DR4: [Long-period Galactic Wolf-Rayet binaries are truly missing: Constraints from Gaia DR4 astrometry and binary population synthesis](https://arxiv.org/abs/2612.37682): K. Deshmukh, H. Sana, T. Shenar, M. M. Briel, D. Pauli
 - [Far from home: Understanding the large offsets of short gamma-ray bursts with POSYDON](https://arxiv.org/abs/2612.36240): Ish Gupta, Abhishek Chattaraj, Debatri Chattopadhyay, Michael Zevin, Wen-fai Fong
 - [Are dormant and gravitational-wave black holes two distinct populations?](https://arxiv.org/abs/2612.21890): Stefano Rinaldi, Michela Mapelli, Daniel Marín Pina
+- [Dormant black holes and merging black holes have similar mass distributions](https://arxiv.org/abs/2612.12623): Cheyanne Shariat
 
 ---
 
