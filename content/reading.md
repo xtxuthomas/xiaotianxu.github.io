@@ -17,7 +17,6 @@ readingList: true
 - [A Luminous Common-Envelope Progenitor Candidate for the Type Ia-CSM SN 2026sqf](https://arxiv.org/abs/2612.35463): Aswin Suresh, Charles D. Kilpatrick, Wynn V. Jacobson-Galán, Hila Glanz, Alexa C. Gordon
 - Gaia DR4: [The symbiotic X-ray binary V934 Her: A precise orbital characterization with Gaia DR4 and Doppler data](https://arxiv.org/abs/2612.35229): S. Y. Stefanov, A. K. Stefanov, K. A. Stoyanov, D. Ruseva, T. C. Schiwy
 - Gaia DR4: [The Gaia-BHOI-074 triple system with a wide outer orbit](https://arxiv.org/abs/2612.34977): Yunlang Guo, Bo Wang, Jiao Li, Zhanwen Han
-- Gaia DR4: [Orbital Elements and Component Masses of X-Ray Binaries from Gaia DR4](https://arxiv.org/abs/2612.34326): Ying-jie Li, Xianjin Shen, Dejian Liu, Zehao Lin, Jingjing Li
 - [Are Nitrogen-Enhanced Metal-Poor (NEMP) Stars Evolved or Rotating CEMP Stars? Evidence from Detailed Chemical Analysis of Two New NEMP Stars](https://arxiv.org/abs/2612.34123): M. V. Keerthy, S. K. Jeena, Drisya Karinkuzhi, Projjwal Banerjee, J. A. Han
 - Gaia DR4: [Massive Companions to APOGEE Evolved Stars: Joint Orbital Constraints from Gaia Astrometry and Radial Velocities](https://arxiv.org/abs/2612.33854): Xianjin Shen, Ying-Jie Li, Zehao Lin, Dejian Liu, Yan Sun
 - [Universal correlations for supernova explosions of single and binary-stripped stars](https://arxiv.org/abs/2612.33807): Kanji Mori, Fabian R. N. Schneider, Takashi J. Moriya, Ryotaro Chiba, Andris Dorozsmai
