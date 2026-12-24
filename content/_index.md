@@ -90,6 +90,7 @@ I am a Tsung-Dao Lee Postdoctoral Fellow at the Tsung-Dao Lee Institute, Shangha
 - [GWTC-6 introduction](https://arxiv.org/abs/2612.29073) | [GWTC-6 catalog](https://arxiv.org/abs/2612.23563) | [GWTC-6 population](https://arxiv.org/abs/2612.23189)
 - [GWTC-5 update](https://arxiv.org/abs/2605.27225) | [GWTC-5 population](https://arxiv.org/abs/2605.27226)
 - [GWTC-4 introduction](https://arxiv.org/abs/2508.18080) | [GWTC-4 catalog](https://arxiv.org/abs/2508.18082) | [GWTC-4 population](https://arxiv.org/abs/2508.18083)
+- [GWTC-3 catalog](https://arxiv.org/abs/2111.03606) | [GWTC-2 catalog](https://arxiv.org/abs/2010.14527)
 - [BLOeM](https://arxiv.org/abs/2407.14593)
 - [Gaia DR4: Dormant black holes](https://arxiv.org/abs/2612.04279)
 
