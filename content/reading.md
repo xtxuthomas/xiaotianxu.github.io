@@ -41,6 +41,9 @@ readingList: true
 - [Far from home: Understanding the large offsets of short gamma-ray bursts with POSYDON](https://arxiv.org/abs/2612.36240): Ish Gupta, Abhishek Chattaraj, Debatri Chattopadhyay, Michael Zevin, Wen-fai Fong
 - [Are dormant and gravitational-wave black holes two distinct populations?](https://arxiv.org/abs/2612.21890): Stefano Rinaldi, Michela Mapelli, Daniel Marín Pina
 - [Dormant black holes and merging black holes have similar mass distributions](https://arxiv.org/abs/2612.12623): Cheyanne Shariat
+- Gaia DR4: [A bound tertiary to a dormant black hole. Relative astrometry from epoch images of Gaia BH42](https://arxiv.org/abs/2612.41350): S. Shahaf, K. El-Badry, H.-W. Rix, L. Betancourt, M. Fouesneau
+- Gaia DR4: [Twelve long-period black hole binaries from Gaia DR4 and archival astrometry](https://arxiv.org/abs/2612.41239): Kareem El-Badry, Hans-Walter Rix, Samuel Whitebook, Cheyanne Shariat, Casey Y. Lam
+- Gaia DR4: [Making a case for Case B: Dissecting the long-period WR + Be binary WR 143 with HERMES and Gaia](https://arxiv.org/abs/2612.39865): N. Van den put, D. Pauli, K. Deshmukh, H. Sana, K. Dsilva
 
 ---
 
